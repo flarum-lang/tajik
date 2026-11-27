@@ -1,26 +1,20 @@
 {
 	"name": "flarum-lang/tajik",
+	"description": "Tajik Language Pack for Flarum",
 	"type": "flarum-extension",
-	"description": "Tajik language pack for Flarum.",
-	"homepage": "https://github.com/flarum-lang/tajik",
 	"keywords": [
-		"locale",
-		"flarum",
-		"flarum-locale",
-		"tg-locale",
-		"tajik-locale",
-		"tajik"
+		"flarum-locale"
 	],
+	"homepage": "https://github.com/flarum-lang/tajik",
 	"license": "MIT",
 	"support": {
 		"issues": "https://github.com/flarum-lang/tajik/issues",
+		"forum": "https://discuss.flarum.org/d/40216",
 		"source": "https://github.com/flarum-lang/tajik"
 	},
 	"require": {
 		"flarum/core": "^2.0"
 	},
-	"minimum-stability": "dev",
-	"prefer-stable": true,
 	"extra": {
 		"flarum-extension": {
 			"title": "Tajik",
@@ -33,13 +27,7 @@
 		},
 		"flarum-locale": {
 			"code": "tg",
-			"title": "Tajik"
-		},
-		"extiverse": {
-			"discuss": ""
-		},
-		"branch-alias": {
-			"dev-master": "1.x-dev"
+			"title": "Тоҷикӣ"
 		}
 	}
 }
